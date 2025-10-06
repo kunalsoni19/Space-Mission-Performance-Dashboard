@@ -1,7 +1,7 @@
 ## Project Title
 **Space Mission Performance Dashboard – Power BI**
 
-## Short Description / Purpose
+## Purpose
 This project was built to **analyze and visualize the history of space launches** to identify **key trends, top performers, and geographic patterns**.  
 It brings decades of space exploration data together to uncover how the space race has evolved — from Cold War rivalries to the rise of commercial spaceflight.
 
@@ -22,7 +22,7 @@ It brings decades of space exploration data together to uncover how the space ra
 
 ---
 
-## Features / Highlights
+## Highlights
 - **Historical Trend Analysis** → Visualized 60+ years of launch activity to uncover long-term patterns  
 - **Top Performers** → Compared mission success by country and rocket family  
 - **Geographic Insights** → Used map visuals to show global launch site distribution  
