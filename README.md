@@ -46,7 +46,7 @@ It brings decades of space exploration data together to uncover how the space ra
 ## Dashboard Snapshot
 Here’s a preview of the Power BI dashboard:  
 
-![Space Mission Performance Dashboard](https://link-to-your-image-file.com)
+![Space Mission Performance Dashboard](https://github.com/kunalsoni19/Space-Mission-Performance-Dashboard/blob/main/Snapshot%20of%20the%20Dashboard.png)
 
 ---
 
